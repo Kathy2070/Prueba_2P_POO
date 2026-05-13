@@ -1,0 +1,351 @@
+Estudiante: Acosta Hanna
+Fecha: Wed May 13 08:13:36 2026
+Lenguaje: C++
+Promedio: 9.4
+Mayor: 10
+Menor: 8.5
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Andrade Hugo
+Fecha: Wed May 13 08:14:03 2026
+Lenguaje: C++
+Promedio: 8.5
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Atiencia Josué
+Fecha: Wed May 13 08:14:26 2026
+Lenguaje: C++
+Promedio: 8.5
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Balarrezo Diego
+Fecha: Wed May 13 08:15:14 2026
+Lenguaje: C++
+Promedio: 8.5
+Mayor: 9
+Menor: 8
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Barrionuevo Job
+Fecha: Wed May 13 08:15:37 2026
+Lenguaje: C++
+Promedio: 7
+Mayor: 7
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Bedoya Juan
+Fecha: Wed May 13 08:15:57 2026
+Lenguaje: C++
+Promedio: 8.5
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Bravo Samuel
+Fecha: Wed May 13 08:16:23 2026
+Lenguaje: C++
+Promedio: 8.1
+Mayor: 9.5
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Cajiao Paulo
+Fecha: Wed May 13 08:16:38 2026
+Lenguaje: C++
+Promedio: 9.3
+Mayor: 10
+Menor: 8
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Calvopiña Brandon
+Fecha: Wed May 13 08:17:04 2026
+Lenguaje: C++
+Promedio: 7.9
+Mayor: 9
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Castelo Katherine
+Fecha: Wed May 13 08:17:27 2026
+Lenguaje: C++
+Promedio: 9.1
+Mayor: 10
+Menor: 8
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Chacha Víctor
+Fecha: Wed May 13 08:17:53 2026
+Lenguaje: C++
+Promedio: 7.9
+Mayor: 9.5
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Chiluiza Steed
+Fecha: Wed May 13 08:18:16 2026
+Lenguaje: C++
+Promedio: 8.3
+Mayor: 9
+Menor: 7.5
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Domínguez Daniel
+Fecha: Wed May 13 08:46:08 2026
+Lenguaje: C++
+Promedio: 8.4
+Mayor: 9
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Freire Alan
+Fecha: Wed May 13 08:46:44 2026
+Lenguaje: C++
+Promedio: 8.3
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Gualle Abisag
+Fecha: Wed May 13 08:47:00 2026
+Lenguaje: C++
+Promedio: 8.3
+Mayor: 9
+Menor: 7.5
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Guaman Alexander
+Fecha: Wed May 13 08:47:22 2026
+Lenguaje: C++
+Promedio: 7.54
+Mayor: 9
+Menor: 5.7
+Aprobados: 4
+Reprobados: 1
+----------------------
+Estudiante: Guanga Sebastian
+Fecha: Wed May 13 08:47:42 2026
+Lenguaje: C++
+Promedio: 8.7
+Mayor: 10
+Menor: 7.5
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Guanotoa Karla
+Fecha: Wed May 13 08:48:15 2026
+Lenguaje: C++
+Promedio: 8.36
+Mayor: 9
+Menor: 7.5
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Landeta Edison
+Fecha: Wed May 13 08:48:32 2026
+Lenguaje: C++
+Promedio: 7.76
+Mayor: 10
+Menor: 4.8
+Aprobados: 4
+Reprobados: 1
+----------------------
+Estudiante: Lara Karen
+Fecha: Wed May 13 08:49:01 2026
+Lenguaje: C++
+Promedio: 0
+Mayor: 0
+Menor: 0
+Aprobados: 0
+Reprobados: 5
+----------------------
+Estudiante: Loor Jhon
+Fecha: Wed May 13 08:49:24 2026
+Lenguaje: C++
+Promedio: 8.34
+Mayor: 9.2
+Menor: 7.5
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Lopez Washington
+Fecha: Wed May 13 08:49:43 2026
+Lenguaje: C++
+Promedio: 8.36
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Miranda Imanol
+Fecha: Wed May 13 08:49:57 2026
+Lenguaje: C++
+Promedio: 7
+Mayor: 7
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Monar Jhair
+Fecha: Wed May 13 08:50:15 2026
+Lenguaje: C++
+Promedio: 7.96
+Mayor: 9
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Muyulema Mateo
+Fecha: Wed May 13 08:50:33 2026
+Lenguaje: C++
+Promedio: 7.9
+Mayor: 9
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Narváez Antonella
+Fecha: Wed May 13 08:50:47 2026
+Lenguaje: C++
+Promedio: 10
+Mayor: 10
+Menor: 10
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Nuñez Bryan
+Fecha: Wed May 13 08:51:01 2026
+Lenguaje: C++
+Promedio: 8.3
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Pilco Mario
+Fecha: Wed May 13 08:51:19 2026
+Lenguaje: C++
+Promedio: 7.7
+Mayor: 10
+Menor: 4.5
+Aprobados: 4
+Reprobados: 1
+----------------------
+Estudiante: Pomaquero Katherine
+Fecha: Wed May 13 08:51:42 2026
+Lenguaje: C++
+Promedio: 7.86
+Mayor: 10
+Menor: 5
+Aprobados: 4
+Reprobados: 1
+----------------------
+Estudiante: Quevedo Gina
+Fecha: Wed May 13 08:51:59 2026
+Lenguaje: C++
+Promedio: 8.94
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Rivadeneira Matias
+Fecha: Wed May 13 08:52:14 2026
+Lenguaje: C++
+Promedio: 7.7
+Mayor: 10
+Menor: 4
+Aprobados: 4
+Reprobados: 1
+----------------------
+Estudiante: Rocha Carolina
+Fecha: Wed May 13 08:52:29 2026
+Lenguaje: C++
+Promedio: 9.1
+Mayor: 10
+Menor: 8
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Sanchez Isaac
+Fecha: Wed May 13 08:52:47 2026
+Lenguaje: C++
+Promedio: 7.7
+Mayor: 9
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Segovia Joseph
+Fecha: Wed May 13 08:53:05 2026
+Lenguaje: C++
+Promedio: 8.78
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Supe Joan
+Fecha: Wed May 13 08:53:17 2026
+Lenguaje: C++
+Promedio: 7
+Mayor: 7
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Toapanta Matias
+Fecha: Wed May 13 08:53:33 2026
+Lenguaje: C++
+Promedio: 8.7
+Mayor: 10
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Verdesoto Kevin
+Fecha: Wed May 13 08:53:46 2026
+Lenguaje: C++
+Promedio: 8
+Mayor: 8
+Menor: 8
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: ​Villacrés Alejandro
+Fecha: Wed May 13 08:54:04 2026
+Lenguaje: C++
+Promedio: 8
+Mayor: 9.5
+Menor: 7
+Aprobados: 5
+Reprobados: 0
+----------------------
+Estudiante: Viteri Shantal
+Fecha: Wed May 13 08:54:19 2026
+Lenguaje: C++
+Promedio: 9.2
+Mayor: 10
+Menor: 8
+Aprobados: 5
+Reprobados: 0
+----------------------
