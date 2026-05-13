@@ -7,10 +7,10 @@ Programa en C++ que permite:
 - Almacenamiento en archivo
 
 ## Funcionalidades
-✔ Menú interactivo  
-✔ Validación de división por cero  
-✔ Uso de arreglos  
-✔ Persistencia en archivos  
+ Menú interactivo  
+ Validación de división por cero  
+ Uso de arreglos  
+ Persistencia en archivos  
 
 ## Autor
 Katherine Pomaquero
